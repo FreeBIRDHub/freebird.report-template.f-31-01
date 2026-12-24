@@ -1,0 +1,21 @@
+MAINTENANCE_AGENCY_ID,HEADER_ID,TABLE_ID,DIRECTION,CODE,LABEL,VALID_FROM,VALID_TO
+FREEBIRD,F_31.01_X0009,F_31.01,X,0009,Outstanding balances,2026-03-01,9999-12-31
+FREEBIRD,F_31.01_X0010,F_31.01,X,0010,Parent and entities with joint control or significance influence,2026-03-01,9999-12-31
+FREEBIRD,F_31.01_X0020,F_31.01,X,0020,Subsidiaries and other entities of the same group,2026-03-01,9999-12-31
+FREEBIRD,F_31.01_X0030,F_31.01,X,0030,Associates and joint ventures,2026-03-01,9999-12-31
+FREEBIRD,F_31.01_X0040,F_31.01,X,0040,Key management of the institution or its parent,2026-03-01,9999-12-31
+FREEBIRD,F_31.01_X0050,F_31.01,X,0050,Other related parties,2026-03-01,9999-12-31
+FREEBIRD,F_31.01_Y0010,F_31.01,Y,0010,Selected financial assets,2026-03-01,9999-12-31
+FREEBIRD,F_31.01_Y0020,F_31.01,Y,0020,Equity instruments,2026-03-01,9999-12-31
+FREEBIRD,F_31.01_Y0030,F_31.01,Y,0030,Debt securities,2026-03-01,9999-12-31
+FREEBIRD,F_31.01_Y0040,F_31.01,Y,0040,Loans and advances,2026-03-01,9999-12-31
+FREEBIRD,F_31.01_Y0050,F_31.01,Y,0050,Of which: Non-performing,2026-03-01,9999-12-31
+FREEBIRD,F_31.01_Y0060,F_31.01,Y,0060,Selected financial liabilities,2026-03-01,9999-12-31
+FREEBIRD,F_31.01_Y0070,F_31.01,Y,0070,Deposits,2026-03-01,9999-12-31
+FREEBIRD,F_31.01_Y0080,F_31.01,Y,0080,Debt securities issued,2026-03-01,9999-12-31
+FREEBIRD,F_31.01_Y0090,F_31.01,Y,0090,"Nominal amount of loan commitments, financial guarantees and other commitments given",2026-03-01,9999-12-31
+FREEBIRD,F_31.01_Y0100,F_31.01,Y,0100,Of which: Non-performing,2026-03-01,9999-12-31
+FREEBIRD,F_31.01_Y0110,F_31.01,Y,0110,"Loan commitments, financial guarantees and other commitments received",2026-03-01,9999-12-31
+FREEBIRD,F_31.01_Y0120,F_31.01,Y,0120,Notional amount of derivatives,2026-03-01,9999-12-31
+FREEBIRD,F_31.01_Y0131,F_31.01,Y,0131,Accumulated impairment and accumulated negative changes in fair value due to credit risk on non-performing exposures,2026-03-01,9999-12-31
+FREEBIRD,F_31.01_Y0132,F_31.01,Y,0132,Provisions on non-performing exposures,2026-03-01,9999-12-31
